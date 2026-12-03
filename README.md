@@ -7,7 +7,6 @@
   ![Focus](https://img.shields.io/badge/Focus-HPC%20%26%20AI-7C3AED?style=for-the-badge)
   
   [![GitHub Stars](https://img.shields.io/github/stars/pratikabhang/CDAC-ACC-HPC-AI-2026?style=social)](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/stargazers)
-  [![Last Commit](https://img.shields.io/github/last-commit/pratikabhang/CDAC-ACC-HPC-AI-2026)](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/commits/main)
   [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?logo=github)](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026)
 
 </p>
