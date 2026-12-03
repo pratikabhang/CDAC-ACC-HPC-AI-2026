@@ -1,7 +1,5 @@
 # CDAC ACC — High Performance Computing & Artificial Intelligence (2026)
 
-![HPC and AI Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=180&section=header&text=HPC%20%26%20AI%202026&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Programming%20%7C%20Parallel%20Computing%20%7C%20Artificial%20Intelligence&descAlignY=62&descSize=15)
-
 <p align="center">
 
   ![CDAC ACC](https://img.shields.io/badge/Program-CDAC%20ACC-2563EB?style=for-the-badge)
