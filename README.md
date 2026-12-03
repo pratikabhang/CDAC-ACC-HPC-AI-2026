@@ -1,89 +1,57 @@
-# 🚀 CDAC ACC — High Performance Computing & Artificial Intelligence (2026)
+# CDAC ACC — High Performance Computing & Artificial Intelligence (2026)
 
-\<div align="center">
+![HPC and AI Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=180&section=header&text=HPC%20%26%20AI%202026&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Programming%20%7C%20Parallel%20Computing%20%7C%20Artificial%20Intelligence&descAlignY=62&descSize=15)
 
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=HPC%20%26%20AI%202026&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Learning%20%7C%20Programming%20%7C%20Parallel%20Computing&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:06B6D4\&height=190\&section=header\&text=HPC%20%26%20AI%202026\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&desc=Learning%20%7C%20Programming%20%7C%20Parallel%20Computing\&descAlignY=60\&descSize=17)" width="100%" alt="HPC and AI 2026 banner"/>
+<p align="center">
 
-**Academic Notes • Practical Programs • Subject-Wise Study Material**
+  ![CDAC ACC](https://img.shields.io/badge/Program-CDAC%20ACC-2563EB?style=for-the-badge)
+  ![Year](https://img.shields.io/badge/Year-2026-0891B2?style=for-the-badge)
+  ![Focus](https://img.shields.io/badge/Focus-HPC%20%26%20AI-7C3AED?style=for-the-badge)
+  
+  [![GitHub Stars](https://img.shields.io/github/stars/pratikabhang/CDAC-ACC-HPC-AI-2026?style=social)](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/stargazers)
+  [![Last Commit](https://img.shields.io/github/last-commit/pratikabhang/CDAC-ACC-HPC-AI-2026)](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/commits/main)
+  [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?logo=github)](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026)
 
-&#x20; \<img src="[https://img.shields.io/badge/PROGRAM-CDAC%20ACC-2563EB?style=for-the-badge](https://img.shields.io/badge/PROGRAM-CDAC%20ACC-2563EB?style=for-the-badge)" alt="CDAC ACC"/>
-&#x20; \<img src="[https://img.shields.io/badge/YEAR-2026-0891B2?style=for-the-badge](https://img.shields.io/badge/YEAR-2026-0891B2?style=for-the-badge)" alt="2026"/>
-&#x20; \<img src="[https://img.shields.io/badge/FOCUS-HPC%20%26%20AI-7C3AED?style=for-the-badge](https://img.shields.io/badge/FOCUS-HPC%20%26%20AI-7C3AED?style=for-the-badge)" alt="HPC and AI"/>
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-Learning-16A34A?style=for-the-badge](https://img.shields.io/badge/STATUS-Learning-16A34A?style=for-the-badge)" alt="Learning"/>
+</p>
 
-\<br/>\<br/>
+## About This Repository
 
-&#x20; \<a href="[https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Repository-181717?style=flat\&logo=github\&logoColor=white)" alt="GitHub repository"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/stargazers](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/stargazers)">
-&#x20;   \<img src="[https://img.shields.io/github/stars/pratikabhang/CDAC-ACC-HPC-AI-2026?style=flat&logo=github&color=yellow](https://img.shields.io/github/stars/pratikabhang/CDAC-ACC-HPC-AI-2026?style=flat\&logo=github\&color=yellow)" alt="GitHub stars"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/commits/main](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026/commits/main)">
-&#x20;   \<img src="[https://img.shields.io/github/last-commit/pratikabhang/CDAC-ACC-HPC-AI-2026?style=flat&logo=git&color=blue](https://img.shields.io/github/last-commit/pratikabhang/CDAC-ACC-HPC-AI-2026?style=flat\&logo=git\&color=blue)" alt="Last commit"/>
-&#x20; \</a>
+Welcome to the **CDAC ACC — High Performance Computing & Artificial Intelligence (2026)** repository.
 
-\</div>
+This repository organizes academic notes, programming exercises, practical implementations, and learning resources across various areas of computer science and advanced computing.
 
----
+It brings together subject-wise material covering programming, data structures, operating systems, computer networks, cloud computing, parallel programming, statistical analysis, machine learning, deep learning, and high-performance computing.
 
-## 📌 About This Repository
+### Repository Goals
 
-Welcome to **CDAC ACC — High Performance Computing & Artificial Intelligence (2026)**.
+- Build strong programming fundamentals using C, C++, and Python.
+- Understand data structures, algorithms, and problem-solving techniques.
+- Learn Linux commands and operating system concepts.
+- Study computer networks and communication protocols.
+- Understand cloud computing and virtualization.
+- Explore concurrent and parallel programming.
+- Learn statistical concepts and data analysis.
+- Develop an understanding of machine learning and deep learning.
+- Study HPC architecture, performance, and optimization.
+- Maintain organized resources for practical learning and revision.
 
-This repository is a centralized collection of academic notes, programming exercises, practical implementations, and learning resources related to programming, operating systems, networking, cloud computing, parallel programming, statistical analysis, machine learning, and high-performance computing.
+## Table of Contents
 
-The primary objective is to maintain organized, subject-wise learning material that supports:
-
-- 📚 Conceptual understanding and academic preparation.
-- 💻 Hands-on programming and practical implementation.
-- 🧠 Problem-solving and algorithm development.
-- ⚡ Parallel programming and performance optimization.
-- ☁️ Understanding modern computing environments.
-- 📊 Statistical analysis and data interpretation.
-- 🤖 Exploring machine learning and deep learning concepts.
-- 🔬 Understanding high-performance computing technologies.
-
-This repository serves as a structured learning reference for revising programming fundamentals and exploring advanced computing concepts.
-
----
-
-## 📑 Table of Contents
-
-1. [Learning Objectives](#-learning-objectives)
-2. [Repository Structure](#-repository-structure)
-3. [Subject-Wise Contents](#-subject-wise-contents)
-4. [Technology Stack](#-technology-stack)
-5. [Computer Science Fundamentals](#-computer-science-fundamentals)
-6. [Recommended Study Methodology](#-recommended-study-methodology)
-7. [Learning Outcomes](#-learning-outcomes)
-8. [Getting Started](#-getting-started)
-9. [Useful Resources](#-useful-resources)
-10. [Disclaimer](#-disclaimer)
-11. [Author](#-author)
+- [Repository Structure](#repository-structure)
+- [Subject-Wise Contents](#subject-wise-contents)
+- [Technology Stack](#technology-stack)
+- [Core Learning Areas](#core-learning-areas)
+- [Recommended Study Approach](#recommended-study-approach)
+- [Getting Started](#getting-started)
+- [Learning Resources](#learning-resources)
+- [Disclaimer](#disclaimer)
+- [Author](#author)
 
 ---
 
-## 🎯 Learning Objectives
+## Repository Structure
 
-This repository focuses on developing knowledge and practical skills in the following areas:
-
-- 💻 C, C++, and Python programming.
-- 🧮 Data Structures and Algorithms.
-- 🐧 Linux commands and Operating Systems.
-- 🌐 Computer Networks and Internet Protocols.
-- ☁️ Cloud Computing and Virtualization.
-- ⚙️ Concurrent and Parallel Programming.
-- 🚀 High-Performance Computing architectures.
-- 📊 Statistical analysis and data interpretation.
-- 🤖 Machine Learning and Deep Learning fundamentals.
-- 🧠 Computational problem-solving and performance optimization.
-
----
-
-## 📂 Repository Structure
-
-The repository is organized into **12 subject-wise directories**.
+The repository is organized into the following 12 subject-wise directories:
 
 ```text
 CDAC-ACC-HPC-AI-2026/
@@ -104,227 +72,195 @@ CDAC-ACC-HPC-AI-2026/
 └── README.md
 ```
 
----
+## Subject-Wise Contents
 
-## 📚 Subject-Wise Contents
+### 1. C Programming and Data Structures
 
-### 01. 💻 C Programming & Data Structures
+**Directory:** [`C & DS`](./C%20%26%20DS/)
 
-\<details>
-\<summary>\<strong>Explore C & DS topics\</strong>\</summary>
+Fundamental programming concepts and data structures using C.
 
-- Introduction to C programming.
-- Variables, data types, and operators.
-- Conditional statements and loops.
-- Functions, arrays, and strings.
-- Pointers and dynamic memory allocation.
+Topics include:
+
+- C programming fundamentals, variables, data types, and operators.
+- Conditional statements, loops, and functions.
+- Arrays, strings, pointers, and dynamic memory allocation.
 - Structures and unions.
-- Linked lists, stacks, and queues.
-- Trees and searching algorithms.
-- Sorting algorithms and complexity analysis.
+- Linked lists, stacks, queues, and trees.
+- Searching and sorting algorithms.
+- Algorithm analysis and time complexity.
 
-**Repository:** [`C & DS/`](./C%20%26%20DS/)
+### 2. C++ Programming
 
-\</details>
+**Directory:** [`CPP`](./CPP/)
 
-### 02. ⚡ C++ Programming
+Object-oriented programming and software development using C++.
 
-\<details>
-\<summary>\<strong>Explore C++ topics\</strong>\</summary>
+Topics include:
 
-- C++ fundamentals and syntax.
-- Object-Oriented Programming.
-- Classes, objects, and constructors.
-- Inheritance and polymorphism.
-- Encapsulation and abstraction.
-- Function and operator overloading.
-- Pointers and references.
-- Memory management.
+- C++ syntax, data types, and control structures.
+- Classes, objects, constructors, and destructors.
+- Encapsulation, inheritance, and polymorphism.
+- Abstraction and function overloading.
+- Operator overloading.
+- Pointers, references, and memory management.
 - Standard Template Library (STL).
 
-**Repository:** [`CPP/`](./CPP/)
+### 3. C++ Parallel Programming
 
-\</details>
+**Directory:** [`CPP Parallel`](./CPP%20Parallel/)
 
-### 03. 🔄 C++ Parallel Programming
+Parallel and concurrent programming concepts using C++.
 
-\<details>
-\<summary>\<strong>Explore C++ parallel programming topics\</strong>\</summary>
+Topics include:
 
-- Introduction to parallel computing.
 - Processes and threads.
-- Multithreading concepts.
-- Concurrent execution.
-- Synchronization techniques.
+- Multithreading and concurrent execution.
+- Task decomposition and parallel execution.
 - Shared-memory programming.
+- Synchronization mechanisms.
 - Race conditions and thread safety.
-- Parallel performance measurement.
-- Optimization techniques.
+- Parallel performance analysis and optimization.
 
-**Repository:** [`CPP Parallel/`](./CPP%20Parallel/)
+### 4. Python Programming
 
-\</details>
+**Directory:** [`Python`](./Python/)
 
-### 04. 🐍 Python Programming
+Python programming fundamentals and practical application development.
 
-\<details>
-\<summary>\<strong>Explore Python topics\</strong>\</summary>
+Topics include:
 
-- Python fundamentals and syntax.
-- Variables, data types, and operators.
-- Conditional statements and loops.
+- Python syntax, variables, and data types.
+- Operators, conditional statements, and loops.
 - Lists, tuples, dictionaries, and sets.
-- Functions and modules.
-- File handling.
-- Exception handling.
-- Object-Oriented Programming.
+- Functions, modules, and packages.
+- File handling and exception handling.
+- Object-oriented programming.
 - Python libraries and practical applications.
 
-**Repository:** [`Python/`](./Python/)
+### 5. Python Parallel Programming
 
-\</details>
+**Directory:** [`Python Parallel`](./Python%20Parallel/)
 
-### 05. 🚀 Python Parallel Programming
+Concurrent and parallel execution techniques using Python.
 
-\<details>
-\<summary>\<strong>Explore Python parallel programming topics\</strong>\</summary>
+Topics include:
 
-- Introduction to concurrent programming.
+- Concurrent and parallel programming fundamentals.
 - Threading and multiprocessing.
-- Process pools.
-- Task distribution.
+- Process pools and task distribution.
 - Inter-process communication.
-- Parallel execution.
-- Workload management.
-- Performance analysis and optimization.
+- Parallel workload execution.
+- Performance measurement and optimization.
 
-**Repository:** [`Python Parallel/`](./Python%20Parallel/)
+### 6. Linux and Operating Systems
 
-\</details>
+**Directory:** [`Linux & OS`](./Linux%20%26%20OS/)
 
-### 06. 🐧 Linux & Operating Systems
+Linux administration fundamentals and operating system concepts.
 
-\<details>
-\<summary>\<strong>Explore Linux and OS topics\</strong>\</summary>
+Topics include:
 
-- Linux fundamentals and architecture.
-- Essential Linux commands.
+- Linux commands and shell environments.
 - File and directory management.
 - File permissions and ownership.
 - Shell scripting.
-- Process and thread management.
-- CPU scheduling.
+- Processes, threads, and CPU scheduling.
 - Memory management and virtual memory.
 - File systems and system calls.
-- Inter-process communication.
+- Inter-process communication and synchronization.
 
-**Repository:** [`Linux & OS/`](./Linux%20%26%20OS/)
+### 7. Computer Networks and Internet
 
-\</details>
+**Directory:** [`CNI`](./CNI/)
 
-### 07. 🌐 Computer Networks & Internet
+Computer networking concepts and communication protocols.
 
-\<details>
-\<summary>\<strong>Explore networking topics\</strong>\</summary>
+Topics include:
 
-- Introduction to computer networks.
-- OSI and TCP/IP models.
+- OSI and TCP/IP reference models.
 - IP addressing and subnetting.
 - TCP and UDP protocols.
-- DNS and HTTP/HTTPS.
+- DNS, HTTP, and HTTPS.
 - Network devices and topologies.
 - Routing and switching.
 - Client-server architecture.
-- Socket programming.
-- Network communication fundamentals.
+- Socket programming and network communication.
 
-**Repository:** [`CNI/`](./CNI/)
+### 8. Cloud Computing and Operating Systems
 
-\</details>
+**Directory:** [`CC & OPS`](./CC%20%26%20OPS/)
 
-### 08. ☁️ Cloud Computing & Operating Systems
+Cloud infrastructure, virtualization, and related operating system concepts.
 
-\<details>
-\<summary>\<strong>Explore Cloud Computing topics\</strong>\</summary>
+Topics include:
 
-- Introduction to cloud computing.
-- Cloud service models.
+- Cloud computing fundamentals.
+- Cloud service models: IaaS, PaaS, and SaaS.
 - Cloud deployment models.
 - Virtualization and hypervisors.
-- Virtual machines.
-- Resource allocation and management.
+- Virtual machines and resource management.
 - Cloud infrastructure.
-- Scalability and availability.
-- Distributed computing fundamentals.
-- Operating system concepts in cloud environments.
+- Scalability, availability, and distributed resources.
 
-**Repository:** [`CC & OPS/`](./CC%20%26%20OPS/)
+### 9. High Performance Computing
 
-\</details>
+**Directory:** [`HPC`](./HPC/)
 
-### 09. 🖥️ High Performance Computing (HPC)
+Fundamental concepts and architectures used in high-performance computing.
 
-\<details>
-\<summary>\<strong>Explore HPC topics\</strong>\</summary>
+Topics include:
 
-- Introduction to High-Performance Computing.
-- HPC architecture and components.
-- Computing clusters.
+- Introduction to High Performance Computing.
+- HPC architecture and computing clusters.
 - Parallel and distributed computing.
-- Workload decomposition.
-- Scheduling and resource allocation.
-- Performance metrics.
-- Speedup and efficiency.
+- Workload decomposition and scheduling.
+- Performance measurement.
+- Speedup and parallel efficiency.
 - Scalability and load balancing.
 - Performance bottleneck analysis.
 
-**Repository:** [`HPC/`](./HPC/)
+### 10. Advanced High Performance Computing
 
-\</details>
+**Directory:** [`HPC Advance`](./HPC%20Advance/)
 
-### 10. 🔬 Advanced High Performance Computing
+Advanced concepts related to parallel computing and computational performance.
 
-\<details>
-\<summary>\<strong>Explore Advanced HPC topics\</strong>\</summary>
+Topics include:
 
-- Advanced parallel computing.
-- Distributed execution.
-- Communication overhead.
-- HPC performance profiling.
-- Performance optimization.
+- Advanced parallel computing techniques.
+- Distributed execution and communication overhead.
+- Performance profiling and optimization.
 - Parallel workload scaling.
-- Resource utilization.
+- Resource utilization and load balancing.
 - Scientific computing.
 - Large-scale computational applications.
 
-**Repository:** [`HPC Advance/`](./HPC%20Advance/)
+### 11. Machine Learning and Deep Learning
 
-\</details>
+**Directory:** [`ML & DL`](./ML%20%26%20DL/)
 
-### 11. 🤖 Machine Learning & Deep Learning
+Fundamental concepts in artificial intelligence, machine learning, and deep learning.
 
-\<details>
-\<summary>\<strong>Explore ML & DL topics\</strong>\</summary>
+Topics include:
 
 - Introduction to Artificial Intelligence and Machine Learning.
 - Supervised and unsupervised learning.
 - Data preprocessing and feature engineering.
+- Classification and regression.
 - Model training, testing, and evaluation.
-- Classification and regression fundamentals.
 - Neural networks.
 - Deep learning fundamentals.
 - Model performance evaluation.
 
-**Repository:** [`ML & DL/`](./ML%20%26%20DL/)
+### 12. Statistical Analysis
 
-\</details>
+**Directory:** [`Statistical Analysis`](./Statistical%20Analysis/)
 
-### 12. 📊 Statistical Analysis
+Statistical methods and techniques for understanding and analyzing data.
 
-\<details>
-\<summary>\<strong>Explore Statistical Analysis topics\</strong>\</summary>
+Topics include:
 
-- Introduction to statistics and data analysis.
 - Descriptive and inferential statistics.
 - Measures of central tendency.
 - Measures of dispersion.
@@ -333,205 +269,165 @@ CDAC-ACC-HPC-AI-2026/
 - Data interpretation.
 - Statistical analysis and visualization.
 
-**Repository:** [`Statistical Analysis/`](./Statistical%20Analysis/)
-
-\</details>
-
-\<sub>Note: The topics listed above are indicative learning areas. Refer to the actual subject directories and course materials for the precise practical content and syllabus.\</sub>
+> **Note:** The topics above describe the intended learning areas. They are not a verified official syllabus or a guarantee that every listed topic has an implementation in the corresponding directory. Refer to the actual subject folders for available material.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
-The repository focuses on programming languages, development environments, operating systems, and parallel computing technologies.
+The following languages, tools, and technologies are relevant to the subjects covered in this repository.
 
 ### Programming Languages
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python&theme=dark](https://skillicons.dev/icons?i=c,cpp,python\&theme=dark)" alt="C, C++, Python"/>
-\</p>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Development Environment
+### Development Tools
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,bash,vscode,git,github&theme=dark](https://skillicons.dev/icons?i=linux,ubuntu,bash,vscode,git,github\&theme=dark)" alt="Linux, Ubuntu, Bash, VS Code, Git, GitHub"/>
-\</p>
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 
-### Parallel Computing & HPC
+### Operating Systems and Computing Environments
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,linux,cmake&theme=dark](https://skillicons.dev/icons?i=cpp,python,linux,cmake\&theme=dark)" alt="C++, Python, Linux, CMake"/>
-\</p>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**Additional technologies where applicable:**
+### Parallel Computing Technologies
 
 - GCC and G++ compilers.
 - Python 3.
 - POSIX Threads (Pthreads).
 - OpenMP.
-- MPI.
+- Message Passing Interface (MPI).
 - Linux-based computing environments.
 
-\<sub>The technology icons represent relevant tools and learning areas, not a claim that every technology is implemented in every repository exercise.\</sub>
+*These technologies are relevant to the repository's subject areas. Their actual use depends on the individual practical exercises and programs.*
 
 ---
 
-## 🧠 Computer Science Fundamentals
+## Core Learning Areas
 
-Important foundational concepts covered across the repository's learning areas:
+| Area | Concepts |
+|---|---|
+| Programming | C, C++, Python |
+| Data Structures | Arrays, Linked Lists, Stacks, Queues, Trees |
+| Algorithms | Searching, Sorting, Complexity Analysis |
+| Object-Oriented Programming | Encapsulation, Inheritance, Polymorphism |
+| Operating Systems | Processes, Threads, Memory Management |
+| Computer Networks | OSI, TCP/IP, Routing, Network Protocols |
+| Cloud Computing | Virtualization, Service Models, Scalability |
+| Parallel Computing | Threads, Synchronization, Concurrency |
+| HPC | Clusters, Speedup, Efficiency, Optimization |
+| Statistics | Probability, Regression, Data Analysis |
+| Machine Learning | Classification, Regression, Model Evaluation |
+| Deep Learning | Neural Networks and Model Training |
 
-| Area                        | Core Concepts                                |
-| --------------------------- | -------------------------------------------- |
-| Programming                 | C, C++, Python                               |
-| Data Structures             | Arrays, Linked Lists, Stacks, Queues, Trees  |
-| Algorithms                  | Searching, Sorting, Complexity Analysis      |
-| Object-Oriented Programming | Encapsulation, Inheritance, Polymorphism     |
-| Operating Systems           | Processes, Threads, Memory Management        |
-| Networking                  | OSI, TCP/IP, Routing, Protocols              |
-| Cloud Computing             | Virtualization, Service Models, Scalability  |
-| Parallel Computing          | Multithreading, Synchronization, Concurrency |
-| HPC                         | Clusters, Speedup, Efficiency, Optimization  |
-| Statistics                  | Probability, Regression, Data Analysis       |
-| Machine Learning            | Model Training, Classification, Evaluation   |
-| Deep Learning               | Neural Networks, Deep Learning Fundamentals  |
+## Recommended Study Approach
 
----
+A structured approach can help make learning and practical implementation more effective.
 
-## 📖 Recommended Study Methodology
-
-Follow a structured approach to learning and practical implementation:
-
-| Step | Approach      | Description                                          |
-| :--: | ------------- | ---------------------------------------------------- |
-|  01  | 📚 Understand | Learn the fundamental concepts.                      |
-|  02  | 💻 Practise   | Write and execute programs.                          |
-|  03  | 🔍 Analyze    | Understand outputs and implementation details.       |
-|  04  | ⚙️ Optimize   | Improve performance and efficiency where applicable. |
-|  05  | 📝 Revise     | Maintain notes and review important concepts.        |
-|  06  | 🚀 Apply      | Solve practical and computational problems.          |
+| Step | Activity | Purpose |
+|---|---|---|
+| 1 | Understand | Learn the fundamental concepts. |
+| 2 | Practise | Write and execute programs. |
+| 3 | Analyze | Understand program output and implementation details. |
+| 4 | Experiment | Try different approaches and inputs. |
+| 5 | Optimize | Improve performance where applicable. |
+| 6 | Revise | Review notes and important concepts. |
 
 **Learning Cycle:**
 
 `Learn → Implement → Execute → Analyze → Optimize → Revise`
 
----
+## Getting Started
 
-## 🏆 Learning Outcomes
-
-Through consistent study and practical implementation, learners can work towards developing the ability to:
-
-- Write programs using C, C++, and Python.
-- Apply data structures and algorithms to programming problems.
-- Work with Linux environments and understand operating system concepts.
-- Understand networking and cloud computing fundamentals.
-- Develop concurrent and parallel programs.
-- Understand HPC architecture and computing clusters.
-- Analyze computational performance and identify bottlenecks.
-- Understand statistical methods and data interpretation.
-- Explain fundamental machine learning and deep learning concepts.
-- Apply optimization techniques to suitable computational workloads.
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026.git
 ```
 
-### 2. Navigate to the Project
+### Navigate to the Repository
 
 ```bash
 cd CDAC-ACC-HPC-AI-2026
 ```
 
-### 3. Explore the Subject Directories
+### List the Subject Directories
 
 ```bash
 ls
 ```
 
-### 4. Open a Subject Directory
+### Open a Subject Directory
 
-For example:
+For example, to access C programming material:
 
 ```bash
 cd "C & DS"
 ```
 
-Or:
+To access HPC material:
 
 ```bash
 cd "HPC"
 ```
 
-### 5. Start Learning
+Explore the available files and follow the instructions provided with individual programs or practical exercises.
 
-Explore the available notes, source code, programs, and practical exercises in the relevant directories.
+## Learning Resources
 
----
+The following official documentation and reference websites can support further study.
 
-## 🔗 Useful Resources
-
-Official documentation and reference materials for further learning:
-
-| Resource         | Documentation                                                      |
-| ---------------- | ------------------------------------------------------------------ |
-| C++              | [cppreference](https://en.cppreference.com/)                       |
-| Python           | [Python Documentation](https://docs.python.org/3/)                 |
-| Linux            | [Linux Kernel Documentation](https://docs.kernel.org/)             |
-| GCC              | [GCC Documentation](https://gcc.gnu.org/onlinedocs/)               |
-| OpenMP           | [OpenMP Specifications](https://www.openmp.org/specifications/)    |
-| MPI              | [MPI Forum](https://www.mpi-forum.org/)                            |
-| NVIDIA HPC       | [NVIDIA Documentation](https://docs.nvidia.com/)                   |
-| Git              | [Git Documentation](https://git-scm.com/doc)                       |
-| Networking       | [Cloudflare Learning Center](https://www.cloudflare.com/learning/) |
-| Machine Learning | [scikit-learn Documentation](https://scikit-learn.org/stable/)     |
-| Deep Learning    | [PyTorch Documentation](https://docs.pytorch.org/)                 |
-| Statistics       | [SciPy Documentation](https://docs.scipy.org/doc/scipy/)           |
+| Subject | Resource |
+|---|---|
+| C++ | [cppreference](https://en.cppreference.com/) |
+| Python | [Python Documentation](https://docs.python.org/3/) |
+| Linux | [Linux Kernel Documentation](https://docs.kernel.org/) |
+| GCC | [GCC Documentation](https://gcc.gnu.org/onlinedocs/) |
+| OpenMP | [OpenMP Specifications](https://www.openmp.org/specifications/) |
+| MPI | [MPI Forum](https://www.mpi-forum.org/) |
+| HPC | [NVIDIA Documentation](https://docs.nvidia.com/) |
+| Git | [Git Documentation](https://git-scm.com/doc) |
+| Networking | [Cloudflare Learning Center](https://www.cloudflare.com/learning/) |
+| Machine Learning | [scikit-learn Documentation](https://scikit-learn.org/stable/) |
+| Deep Learning | [PyTorch Documentation](https://docs.pytorch.org/) |
+| Statistics | [SciPy Documentation](https://docs.scipy.org/doc/scipy/) |
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
-This repository is maintained for educational purposes, practical learning, and technical revision.
+This repository is maintained independently for educational purposes, practical learning, and technical revision.
 
-It is an independent study repository and is not an official C-DAC publication or an official course syllabus unless explicitly confirmed by the relevant institution.
+It is not an official C-DAC publication and should not be treated as an official course syllabus unless explicitly confirmed by the institution.
 
-The topics listed are indicative learning areas. Actual course coverage, practical requirements, and software dependencies should be verified using the applicable course documentation.
+The subject descriptions are intended as general learning guides. Actual course coverage, practical requirements, and software dependencies should be verified against the relevant course documentation.
 
----
+## Author
 
-## 👨‍💻 Author
+**Pratik Abhang**
 
-\<div align="center">
+Computer Engineer | Programming Enthusiast | HPC & AI Learner
 
-&#x20; \<img src="[https://github.com/pratikabhang.png](https://github.com/pratikabhang.png)" width="120" height="120" alt="Pratik Abhang GitHub avatar"/>
-
-### Pratik Abhang
-
-**Computer Engineer | Programming Enthusiast | HPC & AI Learner**
-
-&#x20; \<a href="[https://github.com/pratikabhang](https://github.com/pratikabhang)">     \<img src="[https://img.shields.io/badge/GitHub-Pratik%20Abhang-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Pratik%20Abhang-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub profile"/>   \</a>
-
-\<br/>\<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-pratikabhang-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pratikabhang)
 
 **Repository:** [CDAC-ACC-HPC-AI-2026](https://github.com/pratikabhang/CDAC-ACC-HPC-AI-2026)
 
-**Profile:** [github.com/pratikabhang](https://github.com/pratikabhang)
-
-\</div>
+**GitHub Profile:** [github.com/pratikabhang](https://github.com/pratikabhang)
 
 ---
 
-\<div align="center">
+<p align="center">
 
-### ⭐ Learn. Build. Experiment. Optimize.
+  **Learn • Build • Experiment • Optimize**
 
-*A structured journey into Programming, Parallel Computing, High-Performance Computing, and Artificial Intelligence.*
+  *A learning journey through Programming, Parallel Computing, High Performance Computing, and Artificial Intelligence.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:06B6D4\&height=110\&section=footer)" width="100%" alt="Footer banner"/>
+</p>
 
-\</div>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=100&section=footer)
